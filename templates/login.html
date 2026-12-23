@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Login | Flask Auth Portal{% endblock %}
+
+{% block content %}
+
+<div class="auth-card card mx-auto">
+    <div class="card-body p-4 p-md-5">
+
+        <div class="text-center mb-4">
+            <div class="auth-icon">F</div>
+            <h2 class="mb-2">Welcome Back!</h2>
+            <p class="text-muted">Sign in to continue to your account.</p>
+        </div>
+
+        <form method="post">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <div class="mb-4">
+                <label class="form-label" for="email">Email Address</label>
+                <input
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="Enter your email"
+                    maxlength="150"
+                    required
+                    autocomplete="email">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label" for="password">Password</label>
+                <input
+                    class="form-control"
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Enter your password"
+                    required
+                    autocomplete="current-password">
+            </div>
+
+            <button class="btn btn-primary w-100" type="submit">
+                Sign In
+            </button>
+        </form>
+
+        <div class="text-center mt-4">
+            <p class="text-muted mb-0">
+                Don't have an account?
+                <a href="{{ url_for('register') }}" class="fw-semibold text-decoration-none">
+                    Create Account
+                </a>
+            </p>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

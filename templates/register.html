@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block title %}Register | Flask Auth Portal{% endblock %}
+
+{% block content %}
+
+<div class="auth-card card mx-auto">
+    <div class="card-body p-4 p-md-5">
+
+        <div class="text-center mb-4">
+            <div class="auth-icon">F</div>
+            <h2 class="mb-2">Create Account</h2>
+            <p class="text-muted">Join us by creating your account.</p>
+        </div>
+
+        <form method="post">
+
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <div class="mb-3">
+                <label class="form-label" for="name">Full Name</label>
+                <input
+                    class="form-control"
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Enter your full name"
+                    maxlength="100"
+                    required
+                    autocomplete="name">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="email">Email Address</label>
+                <input
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="Enter your email"
+                    maxlength="150"
+                    required
+                    autocomplete="email">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="password">Password</label>
+                <input
+                    class="form-control"
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                    autocomplete="new-password">
+
+                <div class="form-text">Minimum 8 characters required.</div>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label" for="confirm_password">Confirm Password</label>
+                <input
+                    class="form-control"
+                    id="confirm_password"
+                    name="confirm_password"
+                    type="password"
+                    placeholder="Re-enter your password"
+                    minlength="8"
+                    required
+                    autocomplete="new-password">
+            </div>
+
+            <button class="btn btn-primary w-100" type="submit">
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+            <p class="text-muted mb-0">
+                Already have an account?
+                <a href="{{ url_for('login') }}" class="fw-semibold text-decoration-none">
+                    Login
+                </a>
+            </p>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
