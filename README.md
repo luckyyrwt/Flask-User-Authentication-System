@@ -44,7 +44,7 @@ flask-registration-login/
     ├── login.html
     ├── register.html
     ├── dashboard.html
-    └── 404.html
+    └── 404.html '''
 ###Application Screenshots
 
 ###Login Page
