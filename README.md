@@ -48,13 +48,13 @@ flask-registration-login/
 ## Application Screenshots
 
 ### Login Page
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/Login%20page.png)
 
 ### Registration Page
-![Registration Page](screenshots/register.png)
+![Registration Page](screenshots/Create%20account.png)
 
-### User Dashboard
-![Dashboard](screenshots/dashboard.png)
+### Successful Registration & Dashboard
+![Dashboard](screenshots/Successful%20registrationdashboard.png)
 
-### Database Verification
-![Database](screenshots/database.png)
+### MySQL Database Verification
+![Database](screenshots/MySQL%20stored%20account.png)
