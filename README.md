@@ -44,22 +44,19 @@ flask-registration-login/
     ├── login.html
     ├── register.html
     ├── dashboard.html
-    └── 404.html '''
-###Application Screenshots
+    └── 404.html
+```
 
-###Login Page
+## Application Screenshots
+
+### Login Page
 ![Login Page](screenshots/Login%20page.png)
 
-
-
-###Registration Page
+### Registration Page
 ![Registration Page](screenshots/Create%20account.png)
 
-
-
-###Successful Registration & Dashboard
+### Successful Registration & Dashboard
 ![Dashboard](screenshots/Successful%20registrationdashboard.png)
 
-
-###MySQL Database Verification
+### MySQL Database Verification
 ![Database](screenshots/MySQL%20stored%20account.png)
